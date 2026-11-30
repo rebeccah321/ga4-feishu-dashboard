@@ -247,7 +247,9 @@ def main():
     o1 = [["周次", "截止日期", "方案区独立访客数", "方案区浏览PV", "CTA点击量", "CTA点击率(%)",
            "浏览PV周环比(%)", "流量最高方案", "增长最快方案", "社媒总曝光量"]]
     prev = {}
-    for r in sorted(ov, key=lambda x: x["week_ending"]):
+    # 01 是对外周趋势表，只展示完整周；本周进度看 02/03/04（带“本周（未完整）”状态）
+    ov_complete = [x for x in ov if x["week_ending"] not in part_weeks]
+    for r in sorted(ov_complete, key=lambda x: x["week_ending"]):
         we = r["week_ending"]
         pv = num(r["solution_pv"])
         cta = num(r["cta_clicks"])
