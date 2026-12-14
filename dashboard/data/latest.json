@@ -1,22 +1,15 @@
 {
-  "generated_at": "2026-12-07T18:44:03",
+  "generated_at": "2026-12-14T15:22:31",
   "date_range": {
-    "start": "2026-10-26",
-    "end": "2026-12-06"
+    "start": "2026-11-02",
+    "end": "2026-12-13"
   },
   "property": "502086217",
   "summary": {
-    "total_views": 97849,
-    "active_users": 83357,
-    "sessions": 92229,
+    "total_views": 101234,
+    "active_users": 86237,
+    "sessions": 95259,
     "by_day": {
-      "2026-10-26": 2741,
-      "2026-10-27": 2473,
-      "2026-10-28": 2534,
-      "2026-10-29": 2471,
-      "2026-10-30": 2276,
-      "2026-10-31": 1236,
-      "2026-11-01": 1039,
       "2026-11-02": 2526,
       "2026-11-03": 2902,
       "2026-11-04": 2826,
@@ -51,77 +44,84 @@
       "2026-12-03": 3071,
       "2026-12-04": 3047,
       "2026-12-05": 1483,
-      "2026-12-06": 1592
+      "2026-12-06": 1592,
+      "2026-12-07": 2623,
+      "2026-12-08": 2796,
+      "2026-12-09": 2996,
+      "2026-12-10": 3188,
+      "2026-12-11": 2786,
+      "2026-12-12": 1893,
+      "2026-12-13": 1873
     },
     "by_channel": {
-      "Organic Search": 38545,
-      "Direct": 29278,
-      "Unassigned": 17532,
-      "Referral": 6360,
-      "Paid Search": 2504,
-      "AI Assistant": 2414,
-      "Organic Social": 840,
-      "Email": 344,
-      "Cross-network": 23,
-      "Organic Video": 9
+      "Organic Search": 39757,
+      "Direct": 31404,
+      "Unassigned": 17555,
+      "Referral": 6329,
+      "Paid Search": 2532,
+      "AI Assistant": 2470,
+      "Organic Social": 813,
+      "Email": 338,
+      "Cross-network": 26,
+      "Organic Video": 10
     },
     "by_lang": {
       "EN": {
-        "pv": 49122,
-        "users": 42424,
-        "sessions": 46877
+        "pv": 50745,
+        "users": 43766,
+        "sessions": 48245
       },
       "CN": {
-        "pv": 38652,
-        "users": 32829,
-        "sessions": 36312
+        "pv": 40388,
+        "users": 34326,
+        "sessions": 37916
       },
       "JP": {
-        "pv": 10075,
-        "users": 8104,
-        "sessions": 9040
+        "pv": 10101,
+        "users": 8145,
+        "sessions": 9098
       }
     },
     "top_pages": {
-      "/": 17341,
-      "/customization": 3877,
-      "/contacts": 3555,
-      "/purchase": 3471,
-      "/about-us": 3156,
-      "/product-category/products-zh-hans": 2665,
-      "/product-category/products": 2584,
-      "/xiao-series-page": 2191,
-      "/category/solutions": 1876,
-      "/jetson-odm": 1621,
-      "/product/respeaker-mic-array-v2-0": 1302,
-      "/product-category/ipc-zh-hans": 956,
-      "/product-category/sensor-zh-hans": 943,
-      "/product-category/hmi-zh-hans": 920,
-      "/product/reterminal-5-hmi-cm4108032-all-in-one-modular-design-ips-multi-touch-screen-rich-interfaces": 913,
-      "/product-category/ipc": 883,
-      "/product-category/sensor": 862,
-      "/product-category/hmi": 826,
-      "/product/recomputer-super-jetson-series": 823,
-      "/product-category/modules": 789
+      "/": 17974,
+      "/contacts": 4490,
+      "/purchase": 3563,
+      "/customization": 3527,
+      "/about-us": 3108,
+      "/product-category/products-zh-hans": 2744,
+      "/product-category/products": 2702,
+      "/xiao-series-page": 2242,
+      "/category/solutions": 1946,
+      "/jetson-odm": 1607,
+      "/product/respeaker-mic-array-v2-0": 1300,
+      "/product-category/ipc-zh-hans": 984,
+      "/product-category/sensor-zh-hans": 983,
+      "/product-category/ipc": 949,
+      "/product-category/hmi-zh-hans": 942,
+      "/product/recomputer-super-jetson-series": 898,
+      "/product/reterminal-5-hmi-cm4108032-all-in-one-modular-design-ips-multi-touch-screen-rich-interfaces": 886,
+      "/product-category/sensor": 867,
+      "/product-category/hmi": 833,
+      "/product-category/modules": 820
     }
   },
   "solution_summary": [
     {
       "slug": "acoustic-audio-ai",
       "lang": "CN",
-      "screen_page_views": 102,
-      "active_users": 73,
-      "sessions": 86,
-      "avg_engagement_seconds": 35.5,
+      "screen_page_views": 88,
+      "active_users": 75,
+      "sessions": 82,
+      "avg_engagement_seconds": 39.9,
       "key_events": 0
     },
     {
       "slug": "acoustic-audio-ai",
       "lang": "EN",
-      "screen_page_views": 181,
-      "active_users": 144,
-      "sessions": 166,
-      "avg_engagement_seconds": 21.3,
+      "screen_page_views": 138,
+      "active_users": 114,
+      "sessions": 128,
+      "avg_engagement_seconds": 28.5,
       "key_events": 0
     },
     {
@@ -129,71 +129,71 @@
       "lang": "JP",
       "screen_page_views": 8,
       "active_users": 8,
-      "sessions": 8,
-      "avg_engagement_seconds": 16.2,
+      "sessions": 9,
+      "avg_engagement_seconds": 17.1,
       "key_events": 0
     },
     {
       "slug": "building-energy-management",
       "lang": "CN",
-      "screen_page_views": 104,
-      "active_users": 95,
-      "sessions": 105,
-      "avg_engagement_seconds": 20.2,
+      "screen_page_views": 116,
+      "active_users": 103,
+      "sessions": 113,
+      "avg_engagement_seconds": 26.0,
       "key_events": 0
     },
     {
       "slug": "building-energy-management",
       "lang": "EN",
-      "screen_page_views": 182,
-      "active_users": 166,
-      "sessions": 190,
-      "avg_engagement_seconds": 28.3,
+      "screen_page_views": 187,
+      "active_users": 165,
+      "sessions": 191,
+      "avg_engagement_seconds": 30.4,
       "key_events": 0
     },
     {
       "slug": "building-energy-management",
       "lang": "JP",
-      "screen_page_views": 19,
-      "active_users": 18,
-      "sessions": 20,
-      "avg_engagement_seconds": 7.9,
+      "screen_page_views": 20,
+      "active_users": 19,
+      "sessions": 21,
+      "avg_engagement_seconds": 7.5,
       "key_events": 0
     },
     {
       "slug": "building-energy-retrofit",
       "lang": "CN",
-      "screen_page_views": 35,
-      "active_users": 32,
-      "sessions": 35,
-      "avg_engagement_seconds": 32.8,
+      "screen_page_views": 39,
+      "active_users": 36,
+      "sessions": 39,
+      "avg_engagement_seconds": 30.0,
       "key_events": 0
     },
     {
       "slug": "building-energy-retrofit",
       "lang": "EN",
-      "screen_page_views": 53,
-      "active_users": 48,
-      "sessions": 52,
-      "avg_engagement_seconds": 26.7,
+      "screen_page_views": 58,
+      "active_users": 50,
+      "sessions": 55,
+      "avg_engagement_seconds": 22.4,
       "key_events": 0
     },
     {
       "slug": "campus-safety-management",
       "lang": "CN",
-      "screen_page_views": 75,
-      "active_users": 72,
-      "sessions": 74,
-      "avg_engagement_seconds": 15.8,
+      "screen_page_views": 79,
+      "active_users": 78,
+      "sessions": 78,
+      "avg_engagement_seconds": 15.3,
       "key_events": 0
     },
     {
       "slug": "campus-safety-management",
       "lang": "EN",
-      "screen_page_views": 116,
-      "active_users": 111,
-      "sessions": 120,
-      "avg_engagement_seconds": 26.6,
+      "screen_page_views": 119,
+      "active_users": 116,
+      "sessions": 126,
+      "avg_engagement_seconds": 28.6,
       "key_events": 0
     },
     {
@@ -202,70 +202,61 @@
       "screen_page_views": 10,
       "active_users": 9,
       "sessions": 10,
-      "avg_engagement_seconds": 7.8,
+      "avg_engagement_seconds": 9.3,
       "key_events": 0
     },
     {
       "slug": "conversational-voice-ai",
       "lang": "CN",
-      "screen_page_views": 124,
-      "active_users": 109,
-      "sessions": 117,
-      "avg_engagement_seconds": 35.2,
-      "key_events": 0
+      "screen_page_views": 159,
+      "active_users": 135,
+      "sessions": 148,
+      "avg_engagement_seconds": 48.3,
+      "key_events": 1
     },
     {
       "slug": "conversational-voice-ai",
       "lang": "EN",
-      "screen_page_views": 85,
-      "active_users": 81,
-      "sessions": 88,
-      "avg_engagement_seconds": 18.6,
+      "screen_page_views": 83,
+      "active_users": 80,
+      "sessions": 87,
+      "avg_engagement_seconds": 23.0,
       "key_events": 0
     },
     {
       "slug": "conversational-voice-ai",
       "lang": "JP",
-      "screen_page_views": 23,
-      "active_users": 21,
-      "sessions": 23,
-      "avg_engagement_seconds": 16.0,
+      "screen_page_views": 27,
+      "active_users": 25,
+      "sessions": 27,
+      "avg_engagement_seconds": 16.8,
       "key_events": 0
     },
     {
       "slug": "elderly-care-monitoring",
       "lang": "CN",
-      "screen_page_views": 146,
-      "active_users": 115,
-      "sessions": 130,
-      "avg_engagement_seconds": 45.3,
+      "screen_page_views": 134,
+      "active_users": 111,
+      "sessions": 122,
+      "avg_engagement_seconds": 47.5,
       "key_events": 0
     },
     {
       "slug": "elderly-care-monitoring",
       "lang": "EN",
-      "screen_page_views": 391,
-      "active_users": 336,
-      "sessions": 400,
-      "avg_engagement_seconds": 38.0,
+      "screen_page_views": 367,
+      "active_users": 316,
+      "sessions": 372,
+      "avg_engagement_seconds": 39.0,
       "key_events": 2
     },
     {
       "slug": "elderly-care-monitoring",
       "lang": "JP",
-      "screen_page_views": 13,
-      "active_users": 9,
+      "screen_page_views": 12,
+      "active_users": 10,
       "sessions": 14,
-      "avg_engagement_seconds": 31.8,
-      "key_events": 0
-    },
-    {
-      "slug": "elderly-care-monitoring)，不用全靠自己生成】",
-      "lang": "EN",
-      "screen_page_views": 2,
-      "active_users": 1,
-      "sessions": 1,
-      "avg_engagement_seconds": 8.0,
+      "avg_engagement_seconds": 24.4,
       "key_events": 0
     },
     {
@@ -280,28 +271,28 @@
     {
       "slug": "environment-monitoring",
       "lang": "CN",
-      "screen_page_views": 59,
-      "active_users": 62,
-      "sessions": 62,
-      "avg_engagement_seconds": 15.5,
+      "screen_page_views": 89,
+      "active_users": 92,
+      "sessions": 92,
+      "avg_engagement_seconds": 11.2,
       "key_events": 1
     },
     {
       "slug": "environment-monitoring",
       "lang": "EN",
-      "screen_page_views": 113,
-      "active_users": 94,
-      "sessions": 103,
-      "avg_engagement_seconds": 23.2,
-      "key_events": 0
+      "screen_page_views": 108,
+      "active_users": 89,
+      "sessions": 99,
+      "avg_engagement_seconds": 42.3,
+      "key_events": 1
     },
     {
       "slug": "environment-monitoring",
       "lang": "JP",
-      "screen_page_views": 10,
-      "active_users": 8,
-      "sessions": 8,
-      "avg_engagement_seconds": 26.6,
+      "screen_page_views": 13,
+      "active_users": 10,
+      "sessions": 10,
+      "avg_engagement_seconds": 32.8,
       "key_events": 0
     },
     {
@@ -325,46 +316,46 @@
     {
       "slug": "hazard-response",
       "lang": "CN",
-      "screen_page_views": 77,
-      "active_users": 74,
-      "sessions": 77,
-      "avg_engagement_seconds": 20.8,
+      "screen_page_views": 78,
+      "active_users": 75,
+      "sessions": 78,
+      "avg_engagement_seconds": 20.7,
       "key_events": 0
     },
     {
       "slug": "hazard-response",
       "lang": "EN",
-      "screen_page_views": 163,
-      "active_users": 147,
-      "sessions": 165,
+      "screen_page_views": 172,
+      "active_users": 150,
+      "sessions": 171,
       "avg_engagement_seconds": 42.6,
-      "key_events": 3
+      "key_events": 2
     },
     {
       "slug": "hazard-response",
       "lang": "JP",
-      "screen_page_views": 13,
-      "active_users": 13,
-      "sessions": 13,
-      "avg_engagement_seconds": 17.5,
+      "screen_page_views": 9,
+      "active_users": 8,
+      "sessions": 8,
+      "avg_engagement_seconds": 9.6,
       "key_events": 0
     },
     {
       "slug": "home-building-automation",
       "lang": "CN",
-      "screen_page_views": 27,
-      "active_users": 26,
-      "sessions": 28,
-      "avg_engagement_seconds": 11.0,
+      "screen_page_views": 25,
+      "active_users": 24,
+      "sessions": 25,
+      "avg_engagement_seconds": 7.5,
       "key_events": 0
     },
     {
       "slug": "home-building-automation",
       "lang": "EN",
-      "screen_page_views": 113,
-      "active_users": 95,
-      "sessions": 109,
-      "avg_engagement_seconds": 43.6,
+      "screen_page_views": 97,
+      "active_users": 78,
+      "sessions": 91,
+      "avg_engagement_seconds": 32.1,
       "key_events": 0
     },
     {
@@ -388,28 +379,28 @@
     {
       "slug": "in-person-conversation-intelligence",
       "lang": "CN",
-      "screen_page_views": 66,
-      "active_users": 56,
-      "sessions": 60,
-      "avg_engagement_seconds": 35.4,
+      "screen_page_views": 60,
+      "active_users": 60,
+      "sessions": 63,
+      "avg_engagement_seconds": 30.7,
       "key_events": 0
     },
     {
       "slug": "in-person-conversation-intelligence",
       "lang": "EN",
-      "screen_page_views": 120,
-      "active_users": 103,
-      "sessions": 117,
-      "avg_engagement_seconds": 37.6,
+      "screen_page_views": 134,
+      "active_users": 117,
+      "sessions": 130,
+      "avg_engagement_seconds": 34.7,
       "key_events": 4
     },
     {
       "slug": "in-person-conversation-intelligence",
       "lang": "JP",
-      "screen_page_views": 29,
-      "active_users": 20,
-      "sessions": 23,
-      "avg_engagement_seconds": 28.3,
+      "screen_page_views": 31,
+      "active_users": 22,
+      "sessions": 25,
+      "avg_engagement_seconds": 28.6,
       "key_events": 1
     },
     {
@@ -424,154 +415,154 @@
     {
       "slug": "indoor-outdoor-positioning",
       "lang": "CN",
-      "screen_page_views": 54,
-      "active_users": 47,
-      "sessions": 50,
-      "avg_engagement_seconds": 33.2,
+      "screen_page_views": 49,
+      "active_users": 44,
+      "sessions": 47,
+      "avg_engagement_seconds": 24.8,
       "key_events": 0
     },
     {
       "slug": "indoor-outdoor-positioning",
       "lang": "EN",
       "screen_page_views": 76,
-      "active_users": 71,
-      "sessions": 80,
-      "avg_engagement_seconds": 45.7,
+      "active_users": 67,
+      "sessions": 78,
+      "avg_engagement_seconds": 47.3,
       "key_events": 0
     },
     {
       "slug": "indoor-outdoor-positioning",
       "lang": "JP",
-      "screen_page_views": 8,
-      "active_users": 8,
-      "sessions": 10,
-      "avg_engagement_seconds": 20.2,
+      "screen_page_views": 7,
+      "active_users": 7,
+      "sessions": 8,
+      "avg_engagement_seconds": 23.1,
       "key_events": 0
     },
     {
       "slug": "industrial-control-automation",
       "lang": "CN",
       "screen_page_views": 29,
-      "active_users": 25,
-      "sessions": 25,
-      "avg_engagement_seconds": 21.3,
+      "active_users": 26,
+      "sessions": 26,
+      "avg_engagement_seconds": 19.9,
       "key_events": 0
     },
     {
       "slug": "industrial-control-automation",
       "lang": "EN",
       "screen_page_views": 88,
-      "active_users": 77,
-      "sessions": 87,
-      "avg_engagement_seconds": 34.9,
+      "active_users": 73,
+      "sessions": 82,
+      "avg_engagement_seconds": 37.2,
       "key_events": 0
     },
     {
       "slug": "industrial-control-automation",
       "lang": "JP",
-      "screen_page_views": 7,
-      "active_users": 6,
-      "sessions": 7,
-      "avg_engagement_seconds": 15.1,
+      "screen_page_views": 9,
+      "active_users": 8,
+      "sessions": 9,
+      "avg_engagement_seconds": 14.7,
       "key_events": 0
     },
     {
       "slug": "industrial-visual-inspection",
       "lang": "CN",
-      "screen_page_views": 156,
-      "active_users": 135,
-      "sessions": 147,
-      "avg_engagement_seconds": 51.3,
+      "screen_page_views": 148,
+      "active_users": 133,
+      "sessions": 145,
+      "avg_engagement_seconds": 48.0,
       "key_events": 0
     },
     {
       "slug": "industrial-visual-inspection",
       "lang": "EN",
-      "screen_page_views": 280,
-      "active_users": 238,
-      "sessions": 285,
-      "avg_engagement_seconds": 29.7,
-      "key_events": 1
+      "screen_page_views": 316,
+      "active_users": 262,
+      "sessions": 319,
+      "avg_engagement_seconds": 37.7,
+      "key_events": 5
     },
     {
       "slug": "industrial-visual-inspection",
       "lang": "JP",
-      "screen_page_views": 29,
+      "screen_page_views": 28,
       "active_users": 25,
       "sessions": 26,
-      "avg_engagement_seconds": 39.4,
+      "avg_engagement_seconds": 41.4,
       "key_events": 0
     },
     {
       "slug": "intelligent-video-analytics",
       "lang": "CN",
-      "screen_page_views": 119,
-      "active_users": 95,
-      "sessions": 108,
-      "avg_engagement_seconds": 20.0,
+      "screen_page_views": 116,
+      "active_users": 92,
+      "sessions": 101,
+      "avg_engagement_seconds": 19.2,
       "key_events": 0
     },
     {
       "slug": "intelligent-video-analytics",
       "lang": "EN",
-      "screen_page_views": 257,
-      "active_users": 210,
-      "sessions": 238,
-      "avg_engagement_seconds": 28.3,
+      "screen_page_views": 232,
+      "active_users": 190,
+      "sessions": 211,
+      "avg_engagement_seconds": 26.7,
       "key_events": 0
     },
     {
       "slug": "intelligent-video-analytics",
       "lang": "JP",
-      "screen_page_views": 16,
-      "active_users": 15,
-      "sessions": 16,
-      "avg_engagement_seconds": 18.2,
-      "key_events": 0
-    },
-    {
-      "slug": "off-grid-mesh-communication",
-      "lang": "CN",
-      "screen_page_views": 29,
-      "active_users": 26,
-      "sessions": 28,
-      "avg_engagement_seconds": 22.6,
-      "key_events": 0
-    },
-    {
-      "slug": "off-grid-mesh-communication",
-      "lang": "EN",
-      "screen_page_views": 252,
-      "active_users": 208,
-      "sessions": 233,
-      "avg_engagement_seconds": 33.0,
-      "key_events": 0
-    },
-    {
-      "slug": "off-grid-mesh-communication",
-      "lang": "JP",
-      "screen_page_views": 23,
-      "active_users": 14,
+      "screen_page_views": 20,
+      "active_users": 16,
       "sessions": 18,
-      "avg_engagement_seconds": 30.4,
+      "avg_engagement_seconds": 16.3,
+      "key_events": 0
+    },
+    {
+      "slug": "off-grid-mesh-communication",
+      "lang": "CN",
+      "screen_page_views": 38,
+      "active_users": 37,
+      "sessions": 39,
+      "avg_engagement_seconds": 19.9,
+      "key_events": 0
+    },
+    {
+      "slug": "off-grid-mesh-communication",
+      "lang": "EN",
+      "screen_page_views": 260,
+      "active_users": 212,
+      "sessions": 234,
+      "avg_engagement_seconds": 36.4,
+      "key_events": 0
+    },
+    {
+      "slug": "off-grid-mesh-communication",
+      "lang": "JP",
+      "screen_page_views": 19,
+      "active_users": 13,
+      "sessions": 15,
+      "avg_engagement_seconds": 35.9,
       "key_events": 0
     },
     {
       "slug": "on-device-lm",
       "lang": "CN",
-      "screen_page_views": 21,
-      "active_users": 22,
-      "sessions": 24,
-      "avg_engagement_seconds": 6.4,
+      "screen_page_views": 24,
+      "active_users": 27,
+      "sessions": 29,
+      "avg_engagement_seconds": 10.9,
       "key_events": 0
     },
     {
       "slug": "on-device-lm",
       "lang": "EN",
-      "screen_page_views": 76,
-      "active_users": 70,
-      "sessions": 76,
-      "avg_engagement_seconds": 24.2,
+      "screen_page_views": 98,
+      "active_users": 87,
+      "sessions": 97,
+      "avg_engagement_seconds": 21.7,
       "key_events": 0
     },
     {
@@ -586,28 +577,28 @@
     {
       "slug": "parking-traffic-vision",
       "lang": "CN",
-      "screen_page_views": 58,
-      "active_users": 56,
-      "sessions": 57,
-      "avg_engagement_seconds": 28.0,
+      "screen_page_views": 55,
+      "active_users": 54,
+      "sessions": 54,
+      "avg_engagement_seconds": 26.9,
       "key_events": 0
     },
     {
       "slug": "parking-traffic-vision",
       "lang": "EN",
-      "screen_page_views": 219,
-      "active_users": 202,
-      "sessions": 223,
-      "avg_engagement_seconds": 29.8,
-      "key_events": 0
+      "screen_page_views": 207,
+      "active_users": 192,
+      "sessions": 213,
+      "avg_engagement_seconds": 33.4,
+      "key_events": 1
     },
     {
       "slug": "parking-traffic-vision",
       "lang": "JP",
-      "screen_page_views": 22,
-      "active_users": 21,
-      "sessions": 26,
-      "avg_engagement_seconds": 56.4,
+      "screen_page_views": 39,
+      "active_users": 32,
+      "sessions": 40,
+      "avg_engagement_seconds": 51.2,
       "key_events": 0
     },
     {
@@ -629,6 +620,15 @@
       "key_events": 0
     },
     {
+      "slug": "reference-designs",
+      "lang": "EN",
+      "screen_page_views": 1,
+      "active_users": 1,
+      "sessions": 1,
+      "avg_engagement_seconds": 0.0,
+      "key_events": 0
+    },
+    {
       "slug": "retail-foot-traffic-heatmap",
       "lang": "EN",
       "screen_page_views": 11,
@@ -640,158 +640,32 @@
     {
       "slug": "sensecraft-solution",
       "lang": "CN",
-      "screen_page_views": 76,
-      "active_users": 67,
-      "sessions": 86,
-      "avg_engagement_seconds": 14.9,
+      "screen_page_views": 68,
+      "active_users": 64,
+      "sessions": 78,
+      "avg_engagement_seconds": 20.3,
       "key_events": 0
     },
     {
       "slug": "sensecraft-solution",
       "lang": "EN",
-      "screen_page_views": 129,
-      "active_users": 104,
-      "sessions": 126,
-      "avg_engagement_seconds": 18.4,
+      "screen_page_views": 107,
+      "active_users": 88,
+      "sessions": 101,
+      "avg_engagement_seconds": 18.8,
       "key_events": 0
     },
     {
       "slug": "sensecraft-solution",
-      "lang": "JP",
-      "screen_page_views": 4,
-      "active_users": 4,
-      "sessions": 4,
-      "avg_engagement_seconds": 0.2,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-agriculture-sensing",
-      "lang": "CN",
-      "screen_page_views": 110,
-      "active_users": 102,
-      "sessions": 109,
-      "avg_engagement_seconds": 22.3,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-agriculture-sensing",
-      "lang": "EN",
-      "screen_page_views": 178,
-      "active_users": 165,
-      "sessions": 195,
-      "avg_engagement_seconds": 43.9,
-      "key_events": 2
-    },
-    {
-      "slug": "smart-agriculture-sensing",
-      "lang": "JP",
-      "screen_page_views": 51,
-      "active_users": 36,
-      "sessions": 45,
-      "avg_engagement_seconds": 48.9,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-livestock-farming",
-      "lang": "CN",
-      "screen_page_views": 76,
-      "active_users": 69,
-      "sessions": 76,
-      "avg_engagement_seconds": 25.4,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-livestock-farming",
-      "lang": "EN",
-      "screen_page_views": 216,
-      "active_users": 168,
-      "sessions": 210,
-      "avg_engagement_seconds": 38.8,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-livestock-farming",
-      "lang": "JP",
-      "screen_page_views": 20,
-      "active_users": 16,
-      "sessions": 17,
-      "avg_engagement_seconds": 37.9,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-retail-store",
-      "lang": "CN",
-      "screen_page_views": 63,
-      "active_users": 55,
-      "sessions": 67,
-      "avg_engagement_seconds": 33.0,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-retail-store",
-      "lang": "EN",
-      "screen_page_views": 155,
-      "active_users": 140,
-      "sessions": 164,
-      "avg_engagement_seconds": 45.5,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-retail-store",
       "lang": "JP",
       "screen_page_views": 2,
       "active_users": 2,
       "sessions": 2,
-      "avg_engagement_seconds": 21.5,
+      "avg_engagement_seconds": 0.5,
       "key_events": 0
     },
     {
-      "slug": "smart-spatial-interaction",
-      "lang": "CN",
-      "screen_page_views": 11,
-      "active_users": 12,
-      "sessions": 12,
-      "avg_engagement_seconds": 0.0,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-spatial-interaction",
-      "lang": "EN",
-      "screen_page_views": 353,
-      "active_users": 375,
-      "sessions": 375,
-      "avg_engagement_seconds": 0.0,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-warehouse-management",
-      "lang": "CN",
-      "screen_page_views": 72,
-      "active_users": 67,
-      "sessions": 72,
-      "avg_engagement_seconds": 37.1,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-warehouse-management",
-      "lang": "EN",
-      "screen_page_views": 147,
-      "active_users": 121,
-      "sessions": 143,
-      "avg_engagement_seconds": 38.2,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-warehouse-management",
-      "lang": "JP",
-      "screen_page_views": 15,
-      "active_users": 12,
-      "sessions": 13,
-      "avg_engagement_seconds": 65.5,
-      "key_events": 0
-    },
-    {
-      "slug": "smart-xiao seed studio sense-sensing",
+      "slug": "sensecraft-solutions",
       "lang": "EN",
       "screen_page_views": 1,
       "active_users": 1,
@@ -800,22 +674,148 @@
       "key_events": 0
     },
     {
+      "slug": "smart-agriculture-sensing",
+      "lang": "CN",
+      "screen_page_views": 108,
+      "active_users": 97,
+      "sessions": 103,
+      "avg_engagement_seconds": 24.1,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-agriculture-sensing",
+      "lang": "EN",
+      "screen_page_views": 190,
+      "active_users": 174,
+      "sessions": 201,
+      "avg_engagement_seconds": 47.3,
+      "key_events": 2
+    },
+    {
+      "slug": "smart-agriculture-sensing",
+      "lang": "JP",
+      "screen_page_views": 48,
+      "active_users": 34,
+      "sessions": 42,
+      "avg_engagement_seconds": 52.0,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-livestock-farming",
+      "lang": "CN",
+      "screen_page_views": 77,
+      "active_users": 68,
+      "sessions": 78,
+      "avg_engagement_seconds": 29.4,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-livestock-farming",
+      "lang": "EN",
+      "screen_page_views": 190,
+      "active_users": 154,
+      "sessions": 189,
+      "avg_engagement_seconds": 31.8,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-livestock-farming",
+      "lang": "JP",
+      "screen_page_views": 29,
+      "active_users": 21,
+      "sessions": 25,
+      "avg_engagement_seconds": 37.4,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-retail-store",
+      "lang": "CN",
+      "screen_page_views": 63,
+      "active_users": 52,
+      "sessions": 68,
+      "avg_engagement_seconds": 29.4,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-retail-store",
+      "lang": "EN",
+      "screen_page_views": 167,
+      "active_users": 148,
+      "sessions": 173,
+      "avg_engagement_seconds": 47.2,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-retail-store",
+      "lang": "JP",
+      "screen_page_views": 3,
+      "active_users": 3,
+      "sessions": 3,
+      "avg_engagement_seconds": 60.7,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-spatial-interaction",
+      "lang": "CN",
+      "screen_page_views": 12,
+      "active_users": 13,
+      "sessions": 13,
+      "avg_engagement_seconds": 0.0,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-spatial-interaction",
+      "lang": "EN",
+      "screen_page_views": 401,
+      "active_users": 426,
+      "sessions": 426,
+      "avg_engagement_seconds": 0.0,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-warehouse-management",
+      "lang": "CN",
+      "screen_page_views": 62,
+      "active_users": 56,
+      "sessions": 62,
+      "avg_engagement_seconds": 31.9,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-warehouse-management",
+      "lang": "EN",
+      "screen_page_views": 134,
+      "active_users": 113,
+      "sessions": 136,
+      "avg_engagement_seconds": 32.4,
+      "key_events": 0
+    },
+    {
+      "slug": "smart-warehouse-management",
+      "lang": "JP",
+      "screen_page_views": 17,
+      "active_users": 11,
+      "sessions": 12,
+      "avg_engagement_seconds": 69.5,
+      "key_events": 0
+    },
+    {
       "slug": "voicecollectionanalysis",
       "lang": "CN",
-      "screen_page_views": 51,
-      "active_users": 48,
-      "sessions": 53,
-      "avg_engagement_seconds": 17.9,
+      "screen_page_views": 60,
+      "active_users": 56,
+      "sessions": 65,
+      "avg_engagement_seconds": 24.3,
       "key_events": 0
     },
     {
       "slug": "voicecollectionanalysis",
       "lang": "EN",
-      "screen_page_views": 553,
-      "active_users": 493,
-      "sessions": 568,
-      "avg_engagement_seconds": 25.2,
-      "key_events": 1
+      "screen_page_views": 482,
+      "active_users": 431,
+      "sessions": 490,
+      "avg_engagement_seconds": 24.4,
+      "key_events": 0
     },
     {
       "slug": "voicecollectionanalysis",
@@ -823,34 +823,34 @@
       "screen_page_views": 6,
       "active_users": 6,
       "sessions": 7,
-      "avg_engagement_seconds": 9.9,
+      "avg_engagement_seconds": 16.1,
       "key_events": 0
     },
     {
       "slug": "whole-home-smart-living",
       "lang": "CN",
-      "screen_page_views": 114,
-      "active_users": 102,
-      "sessions": 119,
-      "avg_engagement_seconds": 43.8,
+      "screen_page_views": 125,
+      "active_users": 111,
+      "sessions": 129,
+      "avg_engagement_seconds": 45.2,
       "key_events": 0
     },
     {
       "slug": "whole-home-smart-living",
       "lang": "EN",
-      "screen_page_views": 338,
-      "active_users": 302,
-      "sessions": 347,
-      "avg_engagement_seconds": 31.7,
+      "screen_page_views": 359,
+      "active_users": 322,
+      "sessions": 366,
+      "avg_engagement_seconds": 30.1,
       "key_events": 0
     },
     {
       "slug": "whole-home-smart-living",
       "lang": "JP",
-      "screen_page_views": 16,
-      "active_users": 13,
-      "sessions": 17,
-      "avg_engagement_seconds": 31.5,
+      "screen_page_views": 14,
+      "active_users": 12,
+      "sessions": 15,
+      "avg_engagement_seconds": 23.9,
       "key_events": 0
     }
   ],
@@ -858,162 +858,162 @@
     {
       "layer": "category",
       "lang": "EN",
-      "screen_page_views": 2606,
-      "active_users": 2296,
-      "sessions": 2503,
-      "avg_engagement_seconds": 11.4
+      "screen_page_views": 2646,
+      "active_users": 2334,
+      "sessions": 2529,
+      "avg_engagement_seconds": 10.5
     },
     {
       "layer": "category",
       "lang": "CN",
-      "screen_page_views": 543,
-      "active_users": 481,
-      "sessions": 524,
-      "avg_engagement_seconds": 20.7
+      "screen_page_views": 578,
+      "active_users": 501,
+      "sessions": 549,
+      "avg_engagement_seconds": 20.1
     },
     {
       "layer": "category",
       "lang": "JP",
-      "screen_page_views": 88,
-      "active_users": 76,
-      "sessions": 79,
-      "avg_engagement_seconds": 15.9
+      "screen_page_views": 81,
+      "active_users": 74,
+      "sessions": 78,
+      "avg_engagement_seconds": 17.4
     },
     {
       "layer": "list",
       "lang": "EN",
-      "screen_page_views": 182,
-      "active_users": 149,
-      "sessions": 161,
-      "avg_engagement_seconds": 44.9
+      "screen_page_views": 197,
+      "active_users": 150,
+      "sessions": 168,
+      "avg_engagement_seconds": 40.9
     },
     {
       "layer": "list",
       "lang": "CN",
-      "screen_page_views": 93,
-      "active_users": 90,
-      "sessions": 97,
-      "avg_engagement_seconds": 33.6
+      "screen_page_views": 80,
+      "active_users": 79,
+      "sessions": 84,
+      "avg_engagement_seconds": 35.5
     },
     {
       "layer": "list",
       "lang": "JP",
-      "screen_page_views": 22,
-      "active_users": 16,
-      "sessions": 16,
-      "avg_engagement_seconds": 27.2
-    },
-    {
-      "layer": "lora",
-      "lang": "EN",
-      "screen_page_views": 11,
-      "active_users": 11,
+      "screen_page_views": 20,
+      "active_users": 12,
       "sessions": 12,
-      "avg_engagement_seconds": 3.1
+      "avg_engagement_seconds": 39.9
+    },
+    {
+      "layer": "lora",
+      "lang": "EN",
+      "screen_page_views": 9,
+      "active_users": 9,
+      "sessions": 9,
+      "avg_engagement_seconds": 4.1
     },
     {
       "layer": "lora",
       "lang": "CN",
-      "screen_page_views": 3,
-      "active_users": 3,
-      "sessions": 3,
+      "screen_page_views": 1,
+      "active_users": 1,
+      "sessions": 1,
       "avg_engagement_seconds": 0.0
     },
     {
       "layer": "lora",
       "lang": "JP",
-      "screen_page_views": 75,
-      "active_users": 61,
-      "sessions": 73,
-      "avg_engagement_seconds": 16.6
+      "screen_page_views": 77,
+      "active_users": 63,
+      "sessions": 76,
+      "avg_engagement_seconds": 11.9
     },
     {
       "layer": "solutions",
       "lang": "EN",
-      "screen_page_views": 4901,
-      "active_users": 4324,
-      "sessions": 4918,
-      "avg_engagement_seconds": 29.4
+      "screen_page_views": 4836,
+      "active_users": 4269,
+      "sessions": 4824,
+      "avg_engagement_seconds": 30.1
     },
     {
       "layer": "solutions",
       "lang": "CN",
-      "screen_page_views": 1855,
-      "active_users": 1644,
-      "sessions": 1809,
-      "avg_engagement_seconds": 29.6
+      "screen_page_views": 1902,
+      "active_users": 1721,
+      "sessions": 1879,
+      "avg_engagement_seconds": 30.4
     },
     {
       "layer": "solutions",
       "lang": "JP",
-      "screen_page_views": 354,
-      "active_users": 294,
-      "sessions": 338,
-      "avg_engagement_seconds": 31.1
+      "screen_page_views": 381,
+      "active_users": 311,
+      "sessions": 357,
+      "avg_engagement_seconds": 32.1
     }
   ],
   "ratio_summary": [
     {
       "lang": "EN",
-      "solution_pv": 9266,
-      "total_pv": 49122,
-      "solution_share_pct": 18.86
+      "solution_pv": 9375,
+      "total_pv": 50745,
+      "solution_share_pct": 18.47
     },
     {
       "lang": "CN",
-      "solution_pv": 3687,
-      "total_pv": 38652,
-      "solution_share_pct": 9.54
+      "solution_pv": 3922,
+      "total_pv": 40388,
+      "solution_share_pct": 9.71
     },
     {
       "lang": "JP",
-      "solution_pv": 719,
-      "total_pv": 10075,
-      "solution_share_pct": 7.14
+      "solution_pv": 773,
+      "total_pv": 10101,
+      "solution_share_pct": 7.65
     }
   ],
   "channel_summary": [
     {
       "lang": "EN",
       "channel_group": "Unassigned",
-      "sessions": 3871,
-      "share_pct": 42.2
+      "sessions": 3842,
+      "share_pct": 41.4
     },
     {
       "lang": "EN",
       "channel_group": "Direct",
-      "sessions": 2982,
-      "share_pct": 32.5
-    },
-    {
-      "lang": "EN",
-      "channel_group": "Referral",
-      "sessions": 776,
-      "share_pct": 8.5
+      "sessions": 3211,
+      "share_pct": 34.6
     },
     {
       "lang": "EN",
       "channel_group": "Organic Search",
-      "sessions": 753,
-      "share_pct": 8.2
+      "sessions": 755,
+      "share_pct": 8.1
+    },
+    {
+      "lang": "EN",
+      "channel_group": "Referral",
+      "sessions": 682,
+      "share_pct": 7.4
     },
     {
       "lang": "EN",
       "channel_group": "Organic Social",
-      "sessions": 593,
-      "share_pct": 6.5
+      "sessions": 572,
+      "share_pct": 6.2
     },
     {
       "lang": "EN",
       "channel_group": "AI Assistant",
-      "sessions": 167,
-      "share_pct": 1.8
+      "sessions": 175,
+      "share_pct": 1.9
     },
     {
       "lang": "EN",
       "channel_group": "Paid Search",
-      "sessions": 34,
-      "share_pct": 0.4
+      "sessions": 30,
+      "share_pct": 0.3
     },
     {
       "lang": "EN",
@@ -1030,62 +1030,62 @@
     {
       "lang": "CN",
       "channel_group": "Direct",
-      "sessions": 1766,
-      "share_pct": 48.6
+      "sessions": 1937,
+      "share_pct": 49.5
     },
     {
       "lang": "CN",
       "channel_group": "Organic Search",
-      "sessions": 1001,
-      "share_pct": 27.5
+      "sessions": 1078,
+      "share_pct": 27.6
     },
     {
       "lang": "CN",
       "channel_group": "Referral",
-      "sessions": 667,
-      "share_pct": 18.3
+      "sessions": 656,
+      "share_pct": 16.8
     },
     {
       "lang": "CN",
       "channel_group": "Unassigned",
-      "sessions": 165,
-      "share_pct": 4.5
+      "sessions": 196,
+      "share_pct": 5.0
     },
     {
       "lang": "CN",
       "channel_group": "AI Assistant",
-      "sessions": 37,
-      "share_pct": 1.0
+      "sessions": 43,
+      "share_pct": 1.1
     },
     {
       "lang": "JP",
       "channel_group": "Organic Search",
-      "sessions": 345,
-      "share_pct": 49.5
+      "sessions": 367,
+      "share_pct": 48.9
     },
     {
       "lang": "JP",
       "channel_group": "Direct",
-      "sessions": 260,
-      "share_pct": 37.3
+      "sessions": 298,
+      "share_pct": 39.7
     },
     {
       "lang": "JP",
       "channel_group": "Referral",
-      "sessions": 45,
-      "share_pct": 6.5
+      "sessions": 44,
+      "share_pct": 5.9
     },
     {
       "lang": "JP",
       "channel_group": "AI Assistant",
-      "sessions": 33,
-      "share_pct": 4.7
+      "sessions": 28,
+      "share_pct": 3.7
     },
     {
       "lang": "JP",
       "channel_group": "Unassigned",
       "sessions": 13,
-      "share_pct": 1.9
+      "share_pct": 1.7
     },
     {
       "lang": "JP",

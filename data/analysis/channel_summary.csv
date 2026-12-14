@@ -1,21 +1,21 @@
 lang,channel_group,sessions,share_pct
-EN,Unassigned,3871,42.2
-EN,Direct,2982,32.5
-EN,Referral,776,8.5
-EN,Organic Search,753,8.2
-EN,Organic Social,593,6.5
-EN,AI Assistant,167,1.8
-EN,Paid Search,34,0.4
+EN,Unassigned,3842,41.4
+EN,Direct,3211,34.6
+EN,Organic Search,755,8.1
+EN,Referral,682,7.4
+EN,Organic Social,572,6.2
+EN,AI Assistant,175,1.9
+EN,Paid Search,30,0.3
 EN,Organic Video,4,0.0
 EN,Email,3,0.0
-CN,Direct,1766,48.6
-CN,Organic Search,1001,27.5
-CN,Referral,667,18.3
-CN,Unassigned,165,4.5
-CN,AI Assistant,37,1.0
-JP,Organic Search,345,49.5
-JP,Direct,260,37.3
-JP,Referral,45,6.5
-JP,AI Assistant,33,4.7
-JP,Unassigned,13,1.9
+CN,Direct,1937,49.5
+CN,Organic Search,1078,27.6
+CN,Referral,656,16.8
+CN,Unassigned,196,5.0
+CN,AI Assistant,43,1.1
+JP,Organic Search,367,48.9
+JP,Direct,298,39.7
+JP,Referral,44,5.9
+JP,AI Assistant,28,3.7
+JP,Unassigned,13,1.7
 JP,Organic Social,1,0.1

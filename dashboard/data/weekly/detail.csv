@@ -1,4 +1,19 @@
 week_ending,slug,landing_pv,users,sessions,avg_eng_s,engagement_rate,top_channel,cta_clicks,form_submits,key_events,data_status,wow_pct
+2026-12-13,conversational-voice-ai,66,55,63,65.9,0.3968,Direct,3,0,1,GA4+LeadApi已接入,34.7
+2026-12-13,voicecollectionanalysis,61,53,64,30.4,0.5469,Unassigned,0,0,0,GA4+LeadApi已接入,-4.7
+2026-12-13,building-energy-management,61,48,55,35.2,0.4727,Unassigned,3,0,0,GA4+LeadApi已接入,-3.2
+2026-12-13,smart-agriculture-sensing,59,50,53,40.7,0.5094,Direct,6,0,0,GA4+LeadApi已接入,-11.9
+2026-12-13,smart-livestock-farming,59,50,59,26.5,0.5932,Unassigned,1,0,0,GA4+LeadApi已接入,78.8
+2026-12-13,environment-monitoring,53,47,48,47.0,0.3542,Direct,1,0,1,GA4+LeadApi已接入,35.9
+2026-12-13,intelligent-video-analytics,46,33,37,13.1,0.5135,Direct,0,0,0,GA4+LeadApi已接入,-56.2
+2026-12-13,hazard-response,43,33,37,25.9,0.7027,Direct,2,0,0,GA4+LeadApi已接入,2.4
+2026-12-13,off-grid-mesh-communication,40,37,38,37.4,0.6842,Unassigned,0,0,0,GA4+LeadApi已接入,-13.0
+2026-12-13,acoustic-audio-ai,36,31,35,76.1,0.8,Organic Search,0,0,0,GA4+LeadApi已接入,-21.7
+2026-12-13,campus-safety-management,34,35,36,22.6,0.4444,Direct,2,0,0,GA4+LeadApi已接入,-26.1
+2026-12-13,smart-warehouse-management,32,27,34,13.6,0.6176,Unassigned,0,0,0,GA4+LeadApi已接入,-15.8
+2026-12-13,indoor-outdoor-positioning,21,16,18,23.9,0.6111,Direct,0,0,0,GA4+LeadApi已接入,-12.5
+2026-12-13,building-energy-retrofit,21,17,19,23.7,0.5789,Unassigned,2,0,0,GA4+LeadApi已接入,16.7
+2026-12-13,home-building-automation,15,9,11,26.7,0.8182,Unassigned,0,0,0,GA4+LeadApi已接入,-31.8
 2026-12-06,intelligent-video-analytics,105,64,73,22.0,0.7671,Direct,0,0,0,GA4+LeadApi已接入,118.8
 2026-12-06,smart-agriculture-sensing,67,62,67,40.4,0.4925,Direct,4,0,0,GA4+LeadApi已接入,8.1
 2026-12-06,voicecollectionanalysis,64,58,64,27.0,0.6094,Unassigned,1,0,0,GA4+LeadApi已接入,-21.0
