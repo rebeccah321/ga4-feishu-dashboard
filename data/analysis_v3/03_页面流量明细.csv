@@ -1,4 +1,32 @@
 week_ending,流量类别,页面名称,页面路径,浏览PV,访客数,会话数,平均停留时长(秒),参与率,浏览量周环比
+2026-12-20,方案页,工业视觉检测,/solutions/industrial-visual-inspection,86.0,74.0,88.0,40.0,0.625,-18.9
+2026-12-20,方案页,门店客服质检,/solutions/voicecollectionanalysis,75.0,70.0,76.0,15.2,0.4737,23.0
+2026-12-20,方案页,全屋智能,/solutions/whole-home-smart-living,74.0,63.0,71.0,45.7,0.662,-27.5
+2026-12-20,参考设计,Smart Robot Arm with Vision Brain | reCamera ,/solutions/reference-designs/rebot_agent_arm,69.0,62.0,71.0,27.4,0.7042,-26.6
+2026-12-20,方案页,老人监护,/solutions/elderly-care-monitoring,62.0,58.0,67.0,18.9,0.597,17.0
+2026-12-20,方案页,智能工牌会话分析,/solutions/in-person-conversation-intelligence,58.0,47.0,56.0,41.8,0.6607,26.1
+2026-12-20,方案页,应急响应,/solutions/hazard-response,57.0,50.0,59.0,31.5,0.661,32.6
+2026-12-20,方案页,智慧农业感知,/solutions/smart-agriculture-sensing,57.0,55.0,58.0,29.9,0.5,-3.4
+2026-12-20,方案页,智慧畜牧,/solutions/smart-livestock-farming,55.0,46.0,51.0,27.4,0.4314,-5.2
+2026-12-20,方案页,楼宇能源管理,/solutions/building-energy-management,48.0,46.0,51.0,25.7,0.4902,-21.3
+2026-12-20,方案页,智能仓储管理,/solutions/smart-warehouse-management,45.0,36.0,38.0,44.2,0.7632,40.6
+2026-12-20,方案页,停车视觉监测,/solutions/parking-traffic-vision,44.0,40.0,44.0,33.7,0.7273,-27.9
+2026-12-20,方案页,智能视频分析,/solutions/intelligent-video-analytics,40.0,40.0,41.0,29.7,0.561,-13.0
+2026-12-20,方案页,智慧零售,/solutions/smart-retail-store,39.0,31.0,34.0,52.0,0.5882,-11.4
+2026-12-20,方案页,离网通信,/solutions/off-grid-mesh-communication,38.0,35.0,37.0,32.5,0.7297,0.0
+2026-12-20,方案页,校园安全管理,/solutions/campus-safety-management,32.0,31.0,36.0,17.1,0.3611,-5.9
+2026-12-20,方案页,环境监测,/solutions/environment-monitoring,31.0,31.0,32.0,12.4,0.375,-41.5
+2026-12-20,参考设计,AI Edge Rehabilitation Posture Analysis Refer,/solutions/reference-designs/rehab_posture_analysis,31.0,24.0,27.0,36.4,0.4074,181.8
+2026-12-20,方案页,离线语音控制,/solutions/conversational-voice-ai,29.0,28.0,29.0,9.2,0.4138,-56.1
+2026-12-20,参考设计,Home Assistant Local Voice Hub Reference Desi,/solutions/reference-designs/home-assistant-local-voice-hub,27.0,8.0,11.0,12.5,0.5455,285.7
+2026-12-20,方案页,端侧大语言模型技术方案 | Jetson 与 RK 平台本地推理矩阵,/solutions/on-device-lm,25.0,24.0,26.0,11.7,0.4615,-7.4
+2026-12-20,方案页,声学与音频AI,/solutions/acoustic-audio-ai,24.0,23.0,25.0,20.0,0.56,-33.3
+2026-12-20,方案页,家庭与楼宇自动化,/solutions/home-building-automation,20.0,17.0,17.0,32.5,0.7647,33.3
+2026-12-20,方案页,工业控制自动化,/solutions/industrial-control-automation,19.0,16.0,18.0,6.6,0.4444,-9.5
+2026-12-20,方案页,室内外定位,/solutions/indoor-outdoor-positioning,13.0,13.0,17.0,17.2,0.5882,-38.1
+2026-12-20,方案页,楼宇节能改造,/solutions/building-energy-retrofit,9.0,10.0,11.0,20.9,0.4545,-55.0
+2026-12-20,方案页,SenseCraft工业方案,/solutions/sensecraft-solution,9.0,8.0,12.0,30.3,0.5,-78.6
+2026-12-20,其余页面,其余页面（含旧目录页、未上榜参考设计等 178 个页面）,,1420.0,1310,1412,13.3,0.3378,-3.0
 2026-12-13,方案页,工业视觉检测,/solutions/industrial-visual-inspection,106.0,89.0,105.0,54.5,0.6,49.3
 2026-12-13,方案页,全屋智能,/solutions/whole-home-smart-living,102.0,86.0,91.0,33.2,0.7143,-9.7
 2026-12-13,参考设计,Smart Robot Arm with Vision Brain | reCamera ,/solutions/reference-designs/rebot_agent_arm,94.0,70.0,93.0,19.5,0.5699,-13.0
@@ -443,19 +471,3 @@ week_ending,流量类别,页面名称,页面路径,浏览PV,访客数,会话数,
 2026-08-09,参考设计,Sheep Counter with LoRa / Meshtastic,/solutions/reference-designs/recamera_sheep_counter_lora,22.0,18.0,22.0,45.6,0.7727,37.5
 2026-08-09,参考设计,reCamera 应用画廊可部署方案 | 9 个应用，MQTT + Home Assist,/solutions/reference-designs/recamera_ecosystem,14.0,13.0,16.0,24.2,0.75,7.7
 2026-08-09,其余页面,其余页面（含旧目录页、未上榜参考设计等 29 个页面）,,545.0,443,501,24.5,0.7066,4.4
-2026-08-02,方案页,智能仓储管理,/solutions/smart-warehouse-management,332.0,263.0,335.0,26.8,0.5403,97.6
-2026-08-02,方案页,对话式语音AI,/solutions/conversational-voice-ai,147.0,124.0,152.0,27.4,0.7829,18.5
-2026-08-02,方案页,语音采集分析,/solutions/voicecollectionanalysis,142.0,114.0,143.0,33.8,0.7343,12.7
-2026-08-02,方案页,智能视频分析,/solutions/intelligent-video-analytics,103.0,77.0,102.0,34.9,0.6961,102.0
-2026-08-02,方案页,智慧畜牧,/solutions/smart-livestock-farming,100.0,75.0,100.0,33.4,0.77,20.5
-2026-08-02,方案页,智慧农业感知,/solutions/smart-agriculture-sensing,75.0,57.0,66.0,38.9,0.8333,-5.1
-2026-08-02,方案页,室内外定位,/solutions/indoor-outdoor-positioning,58.0,49.0,61.0,29.0,0.6066,26.1
-2026-08-02,方案页,环境监测,/solutions/environment-monitoring,50.0,49.0,56.0,41.2,0.7143,-23.1
-2026-08-02,方案页,楼宇能源管理,/solutions/building-energy-management,48.0,39.0,44.0,43.4,0.8864,-7.7
-2026-08-02,方案页,校园安全管理,/solutions/campus-safety-management,43.0,31.0,35.0,26.9,0.8286,2.4
-2026-08-02,方案页,楼宇节能改造,/solutions/building-energy-retrofit,36.0,34.0,42.0,22.5,0.7143,20.0
-2026-08-02,方案页,应急响应,/solutions/hazard-response,32.0,29.0,35.0,17.4,0.6571,-30.4
-2026-08-02,参考设计,Reachy Mini 语音机器人可部署方案,/solutions/reference-designs/reachy_claw_voice_robot,24.0,24.0,24.0,30.3,0.8333,41.2
-2026-08-02,参考设计,语音出入库仓储管理可部署方案 | 本地运行,/solutions/reference-designs/smart_warehouse,24.0,21.0,24.0,31.0,0.7083,
-2026-08-02,参考设计,Sheep Counter with LoRa / Meshtastic,/solutions/reference-designs/recamera_sheep_counter_lora,16.0,13.0,18.0,23.6,0.6667,
-2026-08-02,其余页面,其余页面（含旧目录页、未上榜参考设计等 37 个页面）,,535.0,449,504,18.2,0.7679,-1.7

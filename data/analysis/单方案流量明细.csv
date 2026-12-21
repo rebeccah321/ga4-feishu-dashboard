@@ -1,10 +1,25 @@
 week_ending,slug,landing_pv,users,sessions,avg_eng_s,engagement_rate,top_channel,cta_clicks,form_submits,key_events,data_status,wow_pct
-2026-12-13,conversational-voice-ai,66,55,63,65.9,0.3968,Direct,3,0,1,GA4+LeadApi已接入,34.7
+2026-12-20,voicecollectionanalysis,75,70,76,15.2,0.4737,Unassigned,0,0,0,GA4+LeadApi已接入,23.0
+2026-12-20,hazard-response,58,50,59,31.5,0.661,Unassigned,3,0,0,GA4+LeadApi已接入,34.9
+2026-12-20,smart-agriculture-sensing,57,54,57,30.4,0.4912,Direct,2,0,0,GA4+LeadApi已接入,-3.4
+2026-12-20,smart-livestock-farming,55,46,51,27.4,0.4314,Direct,2,0,0,GA4+LeadApi已接入,-6.8
+2026-12-20,building-energy-management,48,45,50,26.3,0.48,Direct,2,0,0,GA4+LeadApi已接入,-21.3
+2026-12-20,smart-warehouse-management,45,36,38,44.2,0.7632,Unassigned,0,0,0,GA4+LeadApi已接入,40.6
+2026-12-20,intelligent-video-analytics,40,39,40,30.4,0.55,Direct,0,0,0,GA4+LeadApi已接入,-13.0
+2026-12-20,off-grid-mesh-communication,38,35,37,32.5,0.7297,Unassigned,0,0,0,GA4+LeadApi已接入,-5.0
+2026-12-20,campus-safety-management,32,30,35,17.6,0.3429,Direct,0,0,0,GA4+LeadApi已接入,-5.9
+2026-12-20,environment-monitoring,31,31,32,12.4,0.375,Direct,0,0,0,GA4+LeadApi已接入,-41.5
+2026-12-20,conversational-voice-ai,29,28,29,9.2,0.4138,Organic Search,0,0,0,GA4+LeadApi已接入,-56.1
+2026-12-20,acoustic-audio-ai,24,23,25,20.0,0.56,Unassigned,0,0,0,GA4+LeadApi已接入,-33.3
+2026-12-20,home-building-automation,20,16,17,32.5,0.7647,Organic Search,0,0,0,GA4+LeadApi已接入,33.3
+2026-12-20,indoor-outdoor-positioning,13,13,17,17.2,0.5882,Unassigned,0,0,0,GA4+LeadApi已接入,-38.1
+2026-12-20,building-energy-retrofit,9,9,10,23.0,0.4,Direct,0,0,0,GA4+LeadApi已接入,-57.1
+2026-12-13,conversational-voice-ai,66,55,63,65.9,0.3968,Direct,3,2,1,GA4+LeadApi已接入,34.7
 2026-12-13,voicecollectionanalysis,61,53,64,30.4,0.5469,Unassigned,0,0,0,GA4+LeadApi已接入,-4.7
 2026-12-13,building-energy-management,61,48,55,35.2,0.4727,Unassigned,3,0,0,GA4+LeadApi已接入,-3.2
 2026-12-13,smart-agriculture-sensing,59,50,53,40.7,0.5094,Direct,6,0,0,GA4+LeadApi已接入,-11.9
 2026-12-13,smart-livestock-farming,59,50,59,26.5,0.5932,Unassigned,1,0,0,GA4+LeadApi已接入,78.8
-2026-12-13,environment-monitoring,53,47,48,47.0,0.3542,Direct,1,0,1,GA4+LeadApi已接入,35.9
+2026-12-13,environment-monitoring,53,47,48,47.0,0.3542,Direct,1,1,1,GA4+LeadApi已接入,35.9
 2026-12-13,intelligent-video-analytics,46,33,37,13.1,0.5135,Direct,0,0,0,GA4+LeadApi已接入,-56.2
 2026-12-13,hazard-response,43,33,37,25.9,0.7027,Direct,2,0,0,GA4+LeadApi已接入,2.4
 2026-12-13,off-grid-mesh-communication,40,37,38,37.4,0.6842,Unassigned,0,0,0,GA4+LeadApi已接入,-13.0
@@ -30,7 +45,7 @@ week_ending,slug,landing_pv,users,sessions,avg_eng_s,engagement_rate,top_channel
 2026-12-06,home-building-automation,22,17,18,24.7,0.6667,Unassigned,0,0,0,GA4+LeadApi已接入,0.0
 2026-12-06,building-energy-retrofit,18,14,15,28.6,0.7333,Unassigned,0,0,0,GA4+LeadApi已接入,80.0
 2026-11-29,voicecollectionanalysis,81,69,74,26.9,0.6216,Unassigned,1,0,0,GA4+LeadApi已接入,-17.3
-2026-11-29,smart-agriculture-sensing,62,52,59,49.9,0.6102,Direct,17,0,1,GA4+LeadApi已接入,6.9
+2026-11-29,smart-agriculture-sensing,62,52,59,49.9,0.6102,Direct,17,1,1,GA4+LeadApi已接入,6.9
 2026-11-29,intelligent-video-analytics,48,41,44,19.2,0.6364,Direct,0,0,0,GA4+LeadApi已接入,-30.4
 2026-11-29,building-energy-management,47,42,44,25.7,0.6591,Unassigned,1,0,0,GA4+LeadApi已接入,-9.6
 2026-11-29,off-grid-mesh-communication,47,40,43,20.8,0.6744,Unassigned,0,0,0,GA4+LeadApi已接入,-23.0
@@ -51,7 +66,7 @@ week_ending,slug,landing_pv,users,sessions,avg_eng_s,engagement_rate,top_channel
 2026-11-22,smart-agriculture-sensing,58,51,56,41.9,0.4643,Direct,4,0,0,GA4+LeadApi已接入,1.8
 2026-11-22,smart-warehouse-management,55,45,54,30.0,0.6111,Direct,2,0,0,GA4+LeadApi已接入,31.0
 2026-11-22,building-energy-management,52,49,55,41.3,0.7091,Unassigned,4,0,0,GA4+LeadApi已接入,-1.9
-2026-11-22,hazard-response,47,46,48,36.6,0.6667,Unassigned,2,0,1,GA4+LeadApi已接入,11.9
+2026-11-22,hazard-response,47,46,48,36.6,0.6667,Unassigned,2,1,1,GA4+LeadApi已接入,11.9
 2026-11-22,conversational-voice-ai,40,35,37,43.5,0.5405,Direct,0,0,0,GA4+LeadApi已接入,-4.8
 2026-11-22,campus-safety-management,39,36,36,40.7,0.5556,Direct,1,0,0,GA4+LeadApi已接入,21.9
 2026-11-22,environment-monitoring,34,30,31,21.4,0.4194,Direct,0,0,0,GA4+LeadApi已接入,-5.6
