@@ -49,17 +49,32 @@ def build_weekly_html():
     latest = max(overview, key=lambda row: row.get("截止日期", ""))
     week_end = latest.get("截止日期", "")
     week_no = latest.get("周次") or latest.get("最新周次", "")
-    current_details = [row for row in details if row.get("截止日期") == week_end]
+    complete_details = [
+        row for row in details
+        if "未完整" not in row.get("数据状态", "")
+    ]
+    complete_references = [
+        row for row in references
+        if "未完整" not in row.get("数据状态", "")
+    ]
+    current_details = [
+        row for row in complete_details
+        if row.get("截止日期") == week_end
+    ]
     current_references = sorted(
-        [row for row in references if row.get("截止日期") == week_end],
+        [row for row in complete_references if row.get("截止日期") == week_end],
         key=lambda row: number(row.get("排名")),
     )
 
-    all_ends = sorted({row.get("截止日期", "") for row in references if row.get("截止日期")})
+    all_ends = sorted({
+        row.get("截止日期", "")
+        for row in complete_references
+        if row.get("截止日期")
+    })
     previous_end = all_ends[-2] if len(all_ends) >= 2 and all_ends[-1] == week_end else None
     previous_reference_pv = {
         row.get("页面名称", ""): number(row.get("浏览PV"))
-        for row in references
+        for row in complete_references
         if row.get("截止日期") == previous_end
     }
 
