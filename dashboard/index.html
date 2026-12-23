@@ -24,6 +24,12 @@ table { width:100%; border-collapse:collapse; font-size:13px; }
 th,td { padding:8px 6px; border-bottom:1px solid var(--line); text-align:left; }
 th { color:var(--muted); font-weight:600; }
 td b { color:var(--blue); }
+.delta.up { color:var(--green); }
+.delta.down { color:var(--red); }
+.weekly-meta { display:flex; gap:18px; flex-wrap:wrap; margin-top:12px; font-size:13px; }
+.weekly-note { color:var(--muted); font-size:12px; margin:10px 0 0; }
+.tag { display:inline-block; padding:2px 8px; border-radius:999px; background:#eef4ff; color:var(--blue); font-size:12px; }
+.muted { color:var(--muted); }
 @media(max-width:900px) { header,main { padding-left:16px; padding-right:16px; } .kpis,.grid2,.grid3 { grid-template-columns:1fr; } }
 </style>
 </head>
@@ -39,6 +45,33 @@ td b { color:var(--blue); }
 <div class="card"><div class="label">会话数</div><div class="value" id="sessions"></div></div>
 <div class="card"><div class="label">关键事件</div><div class="value" id="events"></div></div>
 <div class="card"><div class="label">方案占比</div><div class="value" id="share"></div></div>
+</section>
+
+<section class="card">
+<div class="label">最新完整周 · W51 · 截止 2026-12-20</div>
+<div class="kpis">
+<div><div class="label">方案区浏览 PV</div><div class="value">2,536</div></div>
+<div><div class="label">方案区独立访客</div><div class="value">1,846</div></div>
+<div><div class="label">CTA 点击</div><div class="value">16</div></div>
+<div><div class="label">leads</div><div class="value">2</div></div>
+<div><div class="label">PV 周环比</div><div class="value"><span class="delta down">-8.3%</span></div></div>
+</div>
+<div class="weekly-meta">
+<span>流量最高方案：<b>工业视觉检测</b></span>
+<span>增长最快方案：<b>智能仓储管理(+40.6%)</b></span>
+<span>参考设计 Top3 合计：<b>127 PV</b>（占方案区 PV 5.0%）</span>
+</div>
+<p class="weekly-note">只统计完整周；未完整周不参与周榜。Top3 为当周上榜参考设计，未上榜参考设计归入“其余页面”。</p>
+</section>
+<section class="grid2">
+<div class="card">
+<div class="label">最新完整周 · 方案 Top5</div>
+<table><thead><tr><th>方案</th><th>类型</th><th>PV</th><th>会话</th><th>CTA</th><th>leads</th><th>周环比</th></tr></thead><tbody><tr><td>工业视觉检测</td><td>场景页</td><td>86</td><td>88</td><td>2</td><td>1</td><td><span class="delta down">-18.9%</span></td></tr><tr><td>门店客服质检</td><td>场景页</td><td>75</td><td>76</td><td>0</td><td>0</td><td><span class="delta up">+23.0%</span></td></tr><tr><td>全屋智能</td><td>场景页</td><td>74</td><td>71</td><td>0</td><td>0</td><td><span class="delta down">-27.5%</span></td></tr><tr><td>老人监护</td><td>场景页</td><td>62</td><td>67</td><td>2</td><td>0</td><td><span class="delta up">+17.0%</span></td></tr><tr><td>智能工牌会话分析</td><td>场景页</td><td>58</td><td>56</td><td>2</td><td>0</td><td><span class="delta up">+26.1%</span></td></tr></tbody></table>
+</div>
+<div class="card">
+<div class="label">最新完整周 · 参考设计 Top3</div>
+<table><thead><tr><th>排名</th><th>页面</th><th>浏览 PV</th><th>占方案区 PV</th><th>较上周</th></tr></thead><tbody><tr><td>1</td><td>视觉机械臂</td><td><b>69</b></td><td>2.7%</td><td><span class="delta down">-26.6%</span></td></tr><tr><td>2</td><td>端侧康复姿态分析</td><td><b>31</b></td><td>1.2%</td><td><span class="tag">新上榜</span></td></tr><tr><td>3</td><td>HA本地语音中枢</td><td><b>27</b></td><td>1.1%</td><td><span class="tag">新上榜</span></td></tr></tbody></table>
+</div>
 </section>
 <section class="grid2">
 <div class="card"><div class="label">日浏览趋势</div><canvas id="dayChart"></canvas></div>
