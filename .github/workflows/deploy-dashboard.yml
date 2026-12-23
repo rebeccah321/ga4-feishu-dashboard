@@ -6,6 +6,9 @@ on:
     paths:
       - "dashboard/**"
       - ".github/workflows/deploy-dashboard.yml"
+  workflow_run:
+    workflows: ["Weekly GA4 Tables"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -19,6 +22,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
