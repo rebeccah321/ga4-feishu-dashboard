@@ -6,11 +6,135 @@ render_dashboard.py — 从 dashboard/data/latest.json 渲染自包含 HTML dash
 """
 import json
 import html
+import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 JSON_PATH = ROOT / "dashboard" / "data" / "latest.json"
 OUT_PATH = ROOT / "dashboard" / "index.html"
+V3_DIR = ROOT / "data" / "analysis_v3"
+
+
+def read_csv(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def number(value, default=0.0):
+    try:
+        return float(str(value).replace(",", "").strip())
+    except (TypeError, ValueError):
+        return default
+
+
+def delta_html(value):
+    if value is None or value != value:
+        return '<span class="muted">—</span>'
+    if value > 0:
+        return f'<span class="delta up">+{value:.1f}%</span>'
+    if value < 0:
+        return f'<span class="delta down">{value:.1f}%</span>'
+    return '<span class="delta">0.0%</span>'
+
+
+def build_weekly_html():
+    overview = read_csv(V3_DIR / "01_方案增长总览.csv")
+    details = read_csv(V3_DIR / "02_单方案流量明细.csv")
+    references = read_csv(V3_DIR / "04_参考设计Top3.csv")
+    if not overview or not details:
+        return ""
+
+    latest = max(overview, key=lambda row: row.get("截止日期", ""))
+    week_end = latest.get("截止日期", "")
+    week_no = latest.get("周次") or latest.get("最新周次", "")
+    current_details = [row for row in details if row.get("截止日期") == week_end]
+    current_references = sorted(
+        [row for row in references if row.get("截止日期") == week_end],
+        key=lambda row: number(row.get("排名")),
+    )
+
+    all_ends = sorted({row.get("截止日期", "") for row in references if row.get("截止日期")})
+    previous_end = all_ends[-2] if len(all_ends) >= 2 and all_ends[-1] == week_end else None
+    previous_reference_pv = {
+        row.get("页面名称", ""): number(row.get("浏览PV"))
+        for row in references
+        if row.get("截止日期") == previous_end
+    }
+
+    solution_pv = number(latest.get("方案区浏览PV"))
+    lead_total = sum(number(row.get("leads")) for row in current_details)
+    top_solutions = sorted(current_details, key=lambda row: -number(row.get("方案页浏览PV")))[:5]
+    solution_rows = "".join(
+        "<tr>"
+        f"<td>{html.escape(row.get('方案名称', ''))}</td>"
+        f"<td>{html.escape(row.get('页面类型', ''))}</td>"
+        f"<td>{int(number(row.get('方案页浏览PV'))):,}</td>"
+        f"<td>{int(number(row.get('会话数'))):,}</td>"
+        f"<td>{int(number(row.get('CTA点击量'))):,}</td>"
+        f"<td>{int(number(row.get('leads'))):,}</td>"
+        f"<td>{delta_html(number(row.get('周环比(%)'), float('nan')))}</td>"
+        "</tr>"
+        for row in top_solutions
+    )
+
+    ref_rows = []
+    reference_top_pv = 0.0
+    for index, row in enumerate(current_references, start=1):
+        name = row.get("页面名称", "")
+        pv = number(row.get("浏览PV"))
+        reference_top_pv += pv
+        previous = previous_reference_pv.get(name)
+        if previous is not None and previous > 0:
+            change = delta_html((pv / previous - 1) * 100)
+        elif previous_end:
+            change = '<span class="tag">新上榜</span>'
+        else:
+            change = '<span class="muted">—</span>'
+        share = (pv / solution_pv * 100) if solution_pv else 0
+        ref_rows.append(
+            "<tr>"
+            f"<td>{index}</td>"
+            f"<td>{html.escape(name)}</td>"
+            f"<td><b>{int(pv):,}</b></td>"
+            f"<td>{share:.1f}%</td>"
+            f"<td>{change}</td>"
+            "</tr>"
+        )
+    reference_rows = "".join(ref_rows) or '<tr><td colspan="5">暂无参考设计 Top3 数据</td></tr>'
+    reference_share = (reference_top_pv / solution_pv * 100) if solution_pv else 0
+    wow = latest.get("浏览PV周环比(%)", "")
+    wow_value = number(wow, float("nan")) if wow not in ("", None) else float("nan")
+    wow_display = "—" if wow_value != wow_value else delta_html(wow_value)
+
+    return f"""
+<section class="card">
+<div class="label">最新完整周 · {html.escape(week_no)} · 截止 {html.escape(week_end)}</div>
+<div class="kpis">
+<div><div class="label">方案区浏览 PV</div><div class="value">{int(solution_pv):,}</div></div>
+<div><div class="label">方案区独立访客</div><div class="value">{int(number(latest.get('方案区独立访客数'))):,}</div></div>
+<div><div class="label">CTA 点击</div><div class="value">{int(number(latest.get('CTA点击量'))):,}</div></div>
+<div><div class="label">leads</div><div class="value">{int(lead_total):,}</div></div>
+<div><div class="label">PV 周环比</div><div class="value">{wow_display}</div></div>
+</div>
+<div class="weekly-meta">
+<span>流量最高方案：<b>{html.escape(latest.get('流量最高方案', '—'))}</b></span>
+<span>增长最快方案：<b>{html.escape(latest.get('增长最快方案', '—'))}</b></span>
+<span>参考设计 Top3 合计：<b>{int(reference_top_pv):,} PV</b>（占方案区 PV {reference_share:.1f}%）</span>
+</div>
+<p class="weekly-note">只统计完整周；未完整周不参与周榜。Top3 为当周上榜参考设计，未上榜参考设计归入“其余页面”。</p>
+</section>
+<section class="grid2">
+<div class="card">
+<div class="label">最新完整周 · 方案 Top5</div>
+<table><thead><tr><th>方案</th><th>类型</th><th>PV</th><th>会话</th><th>CTA</th><th>leads</th><th>周环比</th></tr></thead><tbody>{solution_rows}</tbody></table>
+</div>
+<div class="card">
+<div class="label">最新完整周 · 参考设计 Top3</div>
+<table><thead><tr><th>排名</th><th>页面</th><th>浏览 PV</th><th>占方案区 PV</th><th>较上周</th></tr></thead><tbody>{reference_rows}</tbody></table>
+</div>
+</section>"""
 
 
 def render():
@@ -25,6 +149,7 @@ def render():
     channels = data.get("channel_summary", [])
     date_range = data.get("date_range", {})
     generated = data.get("generated_at", "")
+    weekly_html = build_weekly_html()
 
     # 方案对比表行（按 pv 降序，合并三语言）
     slug_pvs = {}
@@ -84,6 +209,12 @@ table {{ width:100%; border-collapse:collapse; font-size:13px; }}
 th,td {{ padding:8px 6px; border-bottom:1px solid var(--line); text-align:left; }}
 th {{ color:var(--muted); font-weight:600; }}
 td b {{ color:var(--blue); }}
+.delta.up {{ color:var(--green); }}
+.delta.down {{ color:var(--red); }}
+.weekly-meta {{ display:flex; gap:18px; flex-wrap:wrap; margin-top:12px; font-size:13px; }}
+.weekly-note {{ color:var(--muted); font-size:12px; margin:10px 0 0; }}
+.tag {{ display:inline-block; padding:2px 8px; border-radius:999px; background:#eef4ff; color:var(--blue); font-size:12px; }}
+.muted {{ color:var(--muted); }}
 @media(max-width:900px) {{ header,main {{ padding-left:16px; padding-right:16px; }} .kpis,.grid2,.grid3 {{ grid-template-columns:1fr; }} }}
 </style>
 </head>
@@ -100,6 +231,7 @@ td b {{ color:var(--blue); }}
 <div class="card"><div class="label">关键事件</div><div class="value" id="events"></div></div>
 <div class="card"><div class="label">方案占比</div><div class="value" id="share"></div></div>
 </section>
+{weekly_html}
 <section class="grid2">
 <div class="card"><div class="label">日浏览趋势</div><canvas id="dayChart"></canvas></div>
 <div class="card"><div class="label">渠道分布</div><canvas id="channelChart"></canvas></div>
